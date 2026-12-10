@@ -2,9 +2,9 @@ variable "REGISTRY" { default = "docker.io" }
 variable "NAMESPACE"  { default = "binarycodes" }
 variable "IMAGE_NAME" { default = "github-runner" }
 
-variable "GH_RUNNER_VERSION" { default = "2.338.2" }
-variable "GH_RUNNER_CHECKSUM_X64"   { default = "sha256:baebf204307bac6193480852732f0aba2ae97b6c5597c244f4d5558390147c40" }
-variable "GH_RUNNER_CHECKSUM_ARM64" { default = "sha256:670adb2f268fe21dcbb58b3db0e0aa9d5b3bddfe2c651481336e561ff86de945" }
+variable "GH_RUNNER_VERSION" { default = "2.339.0" }
+variable "GH_RUNNER_CHECKSUM_X64"   { default = "sha256:f0838d46be1acab720e7d01fdb60ff7b3b5b6c763c3de9d045aadfcbbb4a1599" }
+variable "GH_RUNNER_CHECKSUM_ARM64" { default = "sha256:e129f0ffb318df105d5bfe077981e1e064fda500be5e9f115574f490d0e21429" }
 
 variable "LOCAL" { default = false }
 
