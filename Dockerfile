@@ -4,7 +4,7 @@ ARG RUNNER_CHECKSUM_ARM64="unknown"
 ARG RUNNER_USER="runner"
 
 # fetch the runner natively; only the tarball is arch-specific
-FROM --platform=$BUILDPLATFORM debian:13-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS runner
+FROM --platform=$BUILDPLATFORM debian:13-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS runner
 SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
 
 ARG TARGETARCH
@@ -29,7 +29,7 @@ RUN [ "${RUNNER_VERSION}" != "unknown" ] || { echo "ERROR: RUNNER_VERSION is not
     && tar xzf actions-runner.tar.gz -C /actions-runner
 
 
-FROM debian:13-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747
+FROM debian:13-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 SHELL ["/bin/bash", "-euo", "pipefail", "-c"]
 
 ARG RUNNER_USER
